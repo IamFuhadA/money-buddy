@@ -22,7 +22,7 @@ A clean and intuitive Django-based personal finance tracker to help you manage y
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/yourusername/money-buddy.git
+   git clone https://github.com/IamFuhadA/money-buddy.git
    cd money-buddy
    ```
 
@@ -137,7 +137,7 @@ Potential features for future development:
 **Developer**: Fuhad Arangodan
 
 - LinkedIn: [linkedin.com/in/fuhad-arangodan](https://www.linkedin.com/in/fuhad-arangodan)
-- GitHub: [Your GitHub Profile](https://github.com/yourusername)
+- GitHub: [@IamFuhadA](https://github.com/IamFuhadA)
 
 For questions or suggestions, please open an issue on GitHub or connect on LinkedIn.
 
