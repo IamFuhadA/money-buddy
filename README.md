@@ -134,7 +134,12 @@ Potential features for future development:
 
 ## Contact
 
-For questions or suggestions, please open an issue on GitHub.
+**Developer**: Fuhad Arangodan
+
+- LinkedIn: [linkedin.com/in/fuhad-arangodan](https://www.linkedin.com/in/fuhad-arangodan)
+- GitHub: [Your GitHub Profile](https://github.com/yourusername)
+
+For questions or suggestions, please open an issue on GitHub or connect on LinkedIn.
 
 ---
 
