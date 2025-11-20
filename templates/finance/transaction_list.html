@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="card">
+  <div class="card-header">
+    <h2>Transactions</h2>
+    <a class="btn btn-green" href="{% url 'transactions:create' %}">New Transaction</a>
+  </div>
+  {% if transactions %}
+  <table class="table">
+    <thead>
+      <tr>
+        <th>Title</th>
+        <th>Type</th>
+        <th>Amount</th>
+        <th>Date</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for t in transactions %}
+      <tr>
+        <td><a href="{% url 'transactions:detail' t.pk %}">{{ t.title }}</a></td>
+        <td>
+          <span class="badge {% if t.type == 'income' %}badge-green{% else %}badge-red{% endif %}">{{ t.type|title
+            }}</span>
+        </td>
+        <td>{{ t.formatted_amount }}</td>
+        <td>{{ t.date }}</td>
+        <td>
+          <a class="btn btn-blue btn-sm" href="{% url 'transactions:update' t.pk %}">Edit</a>
+          <a class="btn btn-red btn-sm" href="{% url 'transactions:delete' t.pk %}">Delete</a>
+        </td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  {% else %}
+  <p>No transactions yet. Create your first transaction to get started!
+  </p>
+  {% endif %}
+</section>
+{% endblock %}

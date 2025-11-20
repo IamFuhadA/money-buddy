@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+<section class="card">
+  <div class="card-header">
+    <h2>Welcome Back!</h2>
+  </div>
+  <p>Your current financial snapshot. Stay on top of your money goals!</p>
+</section>
+
+<section class="card">
+  <div class="row">
+    <div class="col">
+      <div class="card card-green">
+        <div class="card-header"><strong>Total Income</strong></div>
+        <div>
+          <h3 class="stat-value">₹{{ total_income }}</h3>
+          <p class="stat-label">From all sources</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card card-red">
+        <div class="card-header"><strong>Total Expenses</strong></div>
+        <div>
+          <h3 class="stat-value">₹{{ total_expenses }}</h3>
+          <p class="stat-label">Spent so far</p>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card card-blue">
+        <div class="card-header"><strong>Current Savings</strong></div>
+        <div>
+          <h3 class="stat-value">₹{{ current_savings }}</h3>
+          <p class="stat-label">Set aside</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="card">
+  <div class="actions">
+    <a class="btn btn-green" href="{% url 'transactions:create' %}">Add Transaction</a>
+    <a class="btn btn-blue" href="{% url 'transactions:list' %}">View Transactions</a>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="card">
+  <h2>{{ object.title }}</h2>
+  <p><strong>Type:</strong>
+    <span class="badge {% if object.is_income %}badge-green{% else %}badge-red{% endif %}">
+      {{ object.type|title }}
+    </span>
+  </p>
+  <p><strong>Amount:</strong> {{ object.formatted_amount }}</p>
+  <p><strong>Date:</strong> {{ object.date }}</p>
+  {% if object.notes %}
+  <p><strong>Notes:</strong> {{ object.notes }}</p>
+  {% endif %}
+  <div class="actions">
+    <a class="btn btn-blue" href="{% url 'transactions:update' object.pk %}">Edit</a>
+    <a class="btn btn-red" href="{% url 'transactions:delete' object.pk %}">Delete</a>
+    <a class="btn" href="{% url 'transactions:list' %}">Back to List</a>
+  </div>
+</section>
+{% endblock %}

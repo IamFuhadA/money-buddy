@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="card">
+  <h2>{% if object %}Edit{% else %}New{% endif %} Transaction</h2>
+  <form method="post">
+    {% csrf_token %}
+    <div class="form-grid">
+      {{ form.as_p }}
+    </div>
+    <div class="actions">
+      <button class="btn btn-green" type="submit">Save</button>
+      <a class="btn" href="{% url 'transactions:list' %}">Cancel</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

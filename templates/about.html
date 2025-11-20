@@ -1,0 +1,45 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="card">
+  <h2>Our Story</h2>
+  <p>
+    Money Buddy was born from a passion for financial wellness and the belief that managing money should be
+    empowering, not stressful. We provide a simple set of tools to make budgeting, tracking expenses, and planning
+    your financial future effortless.
+  </p>
+  <p>
+    Our mission is to help you take control of your finances so you can live with less worry and more choice.
+    From quick budgeting tips and expense tracking to long‑term planning, we help you build stability and reach your
+    goals — whether that's paying off debt, saving for a trip, or investing for retirement.
+  </p>
+  <p>
+    Features: easy transaction tracking, income vs expense overview, and clear summaries to help you make smarter
+    financial decisions.
+  </p>
+</section>
+
+<section class="card">
+  <h2>Connect With Us</h2>
+  <form class="form-grid" onsubmit="return false;">
+    <p>
+      <label>First Name</label>
+      <input type="text" placeholder="First name" />
+    </p>
+    <p>
+      <label>Last Name</label>
+      <input type="text" placeholder="Last name" />
+    </p>
+    <p>
+      <label>Email</label>
+      <input type="email" placeholder="you@example.com" />
+    </p>
+    <p>
+      <label>Message</label>
+      <textarea rows="4" placeholder="Write your message..."></textarea>
+    </p>
+    <div class="actions">
+      <button class="btn btn-blue" type="submit">Send</button>
+    </div>
+  </form>
+</section>
+{% endblock %}
